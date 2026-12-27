@@ -1,4 +1,4 @@
-# Backup by Cinetales
+# Backup
 
 A small Mac app that backs up memory cards, drives and folders by itself.
 
@@ -12,4 +12,4 @@ A small Mac app that backs up memory cards, drives and folders by itself.
 
 The app updates itself after that.
 
-Design by Gautam. © 2026 Cinetales. All rights reserved.
+© 2026 Design by Gautam
