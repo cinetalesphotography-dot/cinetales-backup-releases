@@ -12,4 +12,6 @@ A small Mac app that backs up memory cards, drives and folders by itself.
 
 The app updates itself after that.
 
+**Price:** free for 7 days. After that you need a license key, which works on one Mac for one year. Open Settings, then Info, press Enter key, and send the code you see there to the person who sells Backup.
+
 © 2026 Design by Gautam
