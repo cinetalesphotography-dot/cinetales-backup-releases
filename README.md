@@ -23,7 +23,7 @@ After that the app updates itself.
 
 ## Price
 
-Free for 7 days after you enter your email. After that you need a license key, which works on one computer for one year. Open Backup and send the code you see there to the person who sells it.
+Free for 7 days after you enter your email. After that you need a license key: **₹799 for 1 year**, for one computer. Open Backup, copy the code you see there and send it to cinetalesphotography@gmail.com. You get the key by email.
 
 ## Privacy
 
